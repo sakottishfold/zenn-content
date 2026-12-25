@@ -16,7 +16,7 @@
     "zenn-cli": "^0.4.7"
   },
   "devDependencies": {
-    "oxfmt": "^0.42.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.57.0"
   },
   "packageManager": "pnpm@10.18.1"
